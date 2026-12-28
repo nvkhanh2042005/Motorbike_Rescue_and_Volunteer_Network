@@ -2,12 +2,7 @@
 
 **Ứng dụng Kết nối & Tình nguyện Xe máy** — Đồ án Nhóm 18, lớp 65KTPM
 
-> Đây là **bản sao lưu cá nhân** của đồ án nhóm. Mã nguồn và tài liệu do cả nhóm cùng thực hiện (xem mục [Thành viên và phân công](#thành-viên-và-phân-công)).
-> Kho làm việc gốc của nhóm: <https://github.com/lucthuan1601/project-ptuddd> (thư mục `nhom18-65ktpm`).
 
-**English summary.** Motorbike Rescue & Volunteer Network is a Flutter + Supabase mobile app that connects motorbike riders with nearby repair shops and gas stations, and routes SOS roadside requests to shop owners and volunteers. It is a group project (Group 18, class 65KTPM) for the course *Mobile Application Development*, supervised by M.Sc. Đỗ Oanh Cường. This repository is a personal archive copy; the original team repository is linked above.
-
----
 
 ## Giới thiệu
 
